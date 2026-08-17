@@ -1,0 +1,43 @@
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+bin/
+obj/
+
+# Visual Studio temporary files and caches
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Diagnostic and test logs
+*.log
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# Secrets and local configurations
+/Properties/launchSettings.json
+appsettings.Development.json
+appsettings.Local.json
+
+# ==========================================
+# COMMON IDEs & OS (VS Code, Rider, Mac/Win)
+# ==========================================
+# VS Code
+.vscode/
+!.vscode/extensions.json
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# OS files
+.DS_Store
+Thumbs.db
